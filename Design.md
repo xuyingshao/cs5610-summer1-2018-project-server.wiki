@@ -1,1 +1,1 @@
-[project uml](/Users/cancui/Learn/5610/webdev-project-uml.png)
+![Project UML](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/webdev-project-uml.png)
