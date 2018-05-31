@@ -8,8 +8,8 @@ Solution proposal: The livestream platform provides a platform for user to regis
 
 Data sources: Use Youtube to provide videos and live stream watching.
 
+***
 
-=====
 
 Topic 2: Ticket Manager
 
