@@ -1,11 +1,11 @@
 ![Project UML](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/webdev-project-uml.png)
---Project UML--
+<center>--Project UML--</center>
 
 ![Browse](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/wbdv-project-browse-data-flow.png)
---Browse--
+<center>--Browse--</center>
 
 ![Edit order](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/wbdv-project-edit-order-data-flow.png)
---Edit order--
+<center>--Edit order--</center>
 
 ![order delivery](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/wbdv-project-order-delivery.png)
---order delivery--
+<center>--order delivery--</center>
