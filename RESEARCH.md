@@ -21,8 +21,8 @@ Solution proposal: Event organizers will post information of their events and se
 
 Data sources: We will use Google maps to show location of the event visually.
 
+***
 
-=====
 
 Topic 3: Are you hungry?
 
