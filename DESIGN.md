@@ -8,4 +8,4 @@
 <center>--Edit order--</center>
 
 ![order delivery](https://github.com/xuyingshao/cs5610-summer1-2018-project/blob/master/wbdv-project-order-delivery.png)
-<center>--order delivery--</center>
+<center>--Order delivery--</center>
