@@ -1,4 +1,4 @@
-Our project is composed of two parts: React client and Java server. To run our code locally, you will need to add 2 packages to the Java project: okhttp-3.10.0, json-20180130 to the project. You also have to add the following dependencies to pom.xml file.
+Our project is composed of two parts: React client and Java server. To run our code locally, you will need to add 2 packages to the Java project: [okhttp-3.10.0](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp/3.10.0), [json-20180130](https://mvnrepository.com/artifact/org.json/json/20180130) to the project. You can download the packages by clicking the link above. You also have to add the following dependencies to pom.xml file.
 
 
     <dependency>
