@@ -1,0 +1,20 @@
+Our project is composed of two parts: React client and Java server. To run our code locally, you will need to add 2 packages to the Java project: okhttp-3.10.0, json-20180130 to the project. You also have to add the following dependencies to pom.xml file.
+
+
+    <dependency>
+        <groupId>com.squareup.okhttp3</groupId>
+        <artifactId>okhttp</artifactId>
+        <version>3.10.0</version>
+    </dependency>
+    
+    <dependency>
+        <groupId>org.json</groupId>
+        <artifactId>json</artifactId>
+        <version>20180130</version>
+    </dependency>
+    
+    <dependency>
+        <groupId>com.fasterxml.jackson.core</groupId>
+        <artifactId>jackson-databind</artifactId>
+        <version>2.9.5</version>
+    </dependency>
